@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Podscribe - Transcribe Your Podcasts</title>
+</head>
+<body>
+    <h1>Paste your YouTube Podcast link below</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <input type="text" name="youtube_link" placeholder="Enter YouTube link here" size="50">
+        <button type="submit">Transcribe</button>
+    </form>
+</body>
+</html>
